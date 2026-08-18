@@ -1,0 +1,9 @@
+# Core application dependencies
+streamlit==1.61.1
+pandas==3.0.5
+joblib==1.5.3
+numpy==2.4.6
+
+# Machine Learning — pinned to 1.6.1 (the version used to train and save the model)
+# Upgrading scikit-learn may cause InconsistentVersionWarning when loading the .pkl file
+scikit-learn==1.6.1
